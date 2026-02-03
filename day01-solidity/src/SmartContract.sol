@@ -71,7 +71,7 @@ contract SmartContract is ISmartContract {
 
     function getMyBalance() public view returns (uint256) {
         return balances[msg.sender];
-    }git add .
+    }
 
     function addToBalance() public payable {
         balances[msg.sender] += msg.value;
