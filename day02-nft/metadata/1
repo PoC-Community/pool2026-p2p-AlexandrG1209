@@ -1,0 +1,6 @@
+{
+  "name": "Pickle NFT #1",
+  "description": "First Pepsi Pickle NFT",
+  "image": "ipfs://bafybeigy76eyauisfyqdfvzswwagfbbax2hfkaq4hlbeufjiqhzrbakpxu/Pepsi%20Pickle.png",
+  "attributes": [{ "trait_type": "Rarity", "value": "Legendary" }]
+}
