@@ -1,0 +1,3 @@
+[submodule "day02-erc/lib/openzeppelin-contracts"]
+	path = day02-erc/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts
