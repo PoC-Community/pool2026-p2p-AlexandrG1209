@@ -89,7 +89,7 @@ contract Vault is ReentrancyGuard, Ownable {
 
     function currentRatio() external view returns (uint256) {
         if (totalShares == 0) {
-            return 0;
+            return 1e18;
         }
         return (totalAssets() * 1e18) / totalShares;
     }
